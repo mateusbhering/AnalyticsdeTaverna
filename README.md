@@ -1232,3 +1232,25 @@ cruzando** (impacto de cada rodada) — e vibra junto onde há `navigator.vibrat
 | Mariana Ayumi Dantas Kuramitsu | [@marianakuramitsu](https://github.com/marianakuramitsu) |
 | Yasmin Yumi Tsunokawa | [@Tsunokaway](https://github.com/Tsunokaway) |
 | Mateus Bhering Beltrão Santos | [@mateusbhering](https://github.com/mateusbhering) |
+
+### Quem fez o quê
+
+Resumo a partir do histórico de commits, em ordem alfabética.
+
+**Julia de Moraes Barbosa: backend, dados e gamificação**
+- Estruturou a API do jogo em FastAPI: rotas de jogadores, personagem, batalha, ranking e analytics, com esquema do banco e testes automatizados.
+- Criou o painel de analytics e o funil de conversão, e validou estatisticamente a distribuição das classes do quiz.
+- Levou o cadastro do jogador para o backend e adicionou nome no ranking e compartilhamento do card nas redes.
+- Implementou níveis, raridade, conquistas e missão do dia, além de melhorias de acessibilidade.
+
+**Mateus Bhering Beltrão Santos: base do site, quiz, avatar com IA e duelo**
+- Criou o site e a primeira identidade visual, o login de administradores e a documentação do projeto.
+- Desenvolveu o quiz, com banco de 120 perguntas e motor de classes de RPG, e o card do personagem com QR Code.
+- Implementou a geração de avatar com IA (FastAPI, fila de tarefas e Gemini), com controle de limite de uso e tratamento de falhas.
+- Construiu as páginas de ranking e de duelo, com leitura de QR pela câmera, disputa por três atributos, sons e arena de cartas 3D.
+
+**Yasmin Yumi Tsunokawa: identidade visual, ilustrações e animações**
+- Fez a primeira integração do personagem com o Supabase, salvando os jogadores e os avatares gerados.
+- Redesenhou o site com tema de RPG: cenários, mapa da jornada, ícones próprios, cards da guilda e ilustrações das classes.
+- Reformulou o visual do dashboard, com o mapa de frequência das classes, do formulário do quiz e do card do jogador.
+- Criou o tutorial de captura da foto, a busca de oponente por nome e as animações da batalha.
